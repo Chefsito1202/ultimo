@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Stock Actual</h2>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Código</th>
+            <th>Producto</th>
+            <th>Unidad Primaria</th>
+            <th>Cantidad Actual</th>
+            <th>Precio Unitario</th>
+        </tr>
+    </thead>
+    <tbody>
+    {% for item in stock %}
+        <tr>
+            <td>{{ item.code }}</td>
+            <td>{{ item.product_name }}</td>
+            <td>{{ item.unit_primary }}</td>
+            <td>{{ item.stock_current_qty }}</td>
+            <td>{{ item.price_unit_primary }}</td>
+        </tr>
+    {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

@@ -1,0 +1,30 @@
+{% block content %}
+<h2>Previsualización de Ventas</h2>
+<table class="table table-bordered">
+ <thead>
+ <tr>
+ <th>Fecha</th>
+ <th>Cliente</th>
+ <th>Producto</th>
+ <th>Cantidad</th>
+ <th>Unidad</th>
+ <th>Precio Unitario</th>
+ <th>Total</th>
+ </tr>
+ </thead>
+ <tbody>
+ {% for item in items %}
+ <tr>
+ <td>{{ item.date if item.date else '' }}</td>
+ <td>{{ item.client_name if item.client_name else '' }}</td>
+ <td>{{ item.product_name }}</td>
+ <td>{{ item.quantity }}</td>
+ <td>{{ item.unit }}</td>
+ <td>{{ item.price_unit }}</td>
+ <td>{{ item.total_price }}</td>
+ </tr>
+ {% endfor %}
+ </tbody>
+</table>
+<a href="#" class="btn btn-success">Confirmar e Insertar</a>
+{% endblock %}

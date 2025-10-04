@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Gastos Operativos</h2>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Fecha</th>
+            <th>Categoría</th>
+            <th>Descripción</th>
+            <th>Monto</th>
+        </tr>
+    </thead>
+    <tbody>
+    {% for g in expenses %}
+        <tr>
+            <td>{{ g.date }}</td>
+            <td>{{ g.category }}</td>
+            <td>{{ g.description }}</td>
+            <td>{{ g.amount }}</td>
+        </tr>
+    {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

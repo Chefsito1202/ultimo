@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Modo oscuro */
+[data-bs-theme="dark"] {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255,255,255,.75);
+}
+
+.alert {
+    margin-top: 10px;
+}

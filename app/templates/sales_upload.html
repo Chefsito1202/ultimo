@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Subir Ventas (Mensajes o Texto)</h2>
+<form method="POST">
+    <div class="mb-3">
+        <label for="messages" class="form-label">Mensajes</label>
+        <textarea class="form-control" id="messages" name="messages" rows="10" placeholder="Pega aquí los mensajes de ventas"></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Previsualizar</button>
+</form>
+{% endblock %}

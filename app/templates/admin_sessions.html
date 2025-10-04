@@ -1,0 +1,30 @@
+{% block content %}
+<h2>Sesiones Activas</h2>
+<table class="table table-striped">
+ <thead>
+ <tr>
+ <th>ID</th>
+ <th>Usuario</th>
+ <th>Token</th>
+ <th>Login</th>
+ <th>Activo</th>
+ <th>Acción</th>
+ </tr>
+ </thead>
+ <tbody>
+ {% for s in sessions %}
+ <tr>
+ <td>{{ s.id }}</td>
+ <td>{{ s.user_id }}</td>
+ <td>{{ s.session_token }}</td>
+ <td>{{ s.login_time }}</td>
+ <td>{{ 'Sí' if s.active else 'No' }}</td>
+ <td>
+ <a href="{{ url_for('admin.force_logout', session_id=s.id) }}" class="btn btn-warning btn-sm">
+ Forzar Logout </a>
+ </td>
+ </tr>
+ {% endfor %}
+ </tbody>
+</table>
+{% endblock %}

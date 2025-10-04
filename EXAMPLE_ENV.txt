@@ -1,0 +1,5 @@
+SECRET_KEY=changeme
+DATABASE_URL=sqlite:///data.db
+ADMIN_EMAIL=admin@demo.com
+ADMIN_PW=admin123
+FLASK_ENV=development
